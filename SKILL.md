@@ -9,7 +9,7 @@ triggers:
   - "clarify inverted condition"
   - "assertive logic"
 risk: unverified
-author: william-fitzpatrick
+author: paul-kirby
 tags: [kirby, ai-agent, workflow]
 ---
 
